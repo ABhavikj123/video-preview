@@ -28,7 +28,7 @@ export function generateAssets(params: {
   const {
     videoPath,
     outDir,
-    interval = 2,
+    interval = 1,
     thumbW = 160,
     thumbH = 90,
     cols = 10,

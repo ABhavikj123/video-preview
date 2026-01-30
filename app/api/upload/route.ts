@@ -32,7 +32,7 @@ export async function POST(req: Request) {
     const { duration } = generateAssets({
       videoPath,
       outDir,
-      interval: 2,
+      interval: 1,
       thumbW: 160,
       thumbH: 90,
       cols: 10,
